@@ -1,0 +1,5 @@
+tasks.c:3:6:task1	8	static
+tasks.c:7:6:task2	8	static
+tasks.c:11:6:task3	8	static
+tasks.c:15:6:task4	8	static
+tasks.c:19:6:task5	8	static
